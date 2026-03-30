@@ -1,0 +1,23 @@
+# build
+dist
+
+# dependencies
+node_modules
+
+# os
+.DS_Store
+Thumbs.db
+
+# editors
+.idea
+.vscode
+*.swp
+*.swo
+*~
+
+# env files (don't commit actual configs)
+env.json
+profiles.json
+
+# misc
+*.tsbuildinfo
