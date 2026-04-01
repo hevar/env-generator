@@ -16,6 +16,10 @@
 		"type": "git",
 		"url": "git+https://github.com/hevar/env-generator.git"
 	},
+	"homepage": "https://github.com/hevar/env-generator#readme",
+	"bugs": {
+		"url": "https://github.com/hevar/env-generator/issues"
+	},
 	"files": [
 		"dist",
 		"src",
