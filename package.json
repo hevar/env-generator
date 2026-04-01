@@ -1,5 +1,5 @@
 {
-	"name": "env-generator",
+	"name": "@hevar/env-generator",
 	"version": "1.0.0",
 	"description": "CLI to generate .env files for monorepo apps from a single JSON config with profiles, environments, and interactive mode",
 	"type": "module",
@@ -12,12 +12,17 @@
 			"types": "./dist/env.d.ts"
 		}
 	},
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/hevar/env-generator.git"
+	},
 	"files": [
 		"dist",
+		"src",
 		"env.template.json"
 	],
 	"engines": {
-		"node": ">=24"
+		"node": ">=20"
 	},
 	"scripts": {
 		"build": "tsup",
